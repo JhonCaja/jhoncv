@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhon Caja | Diseñador Web Profesional</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+     <!-- Link de hija de estilos -->
+    <link rel="stylesheet" href="style.css">
+    <!-- scrip de js -->
+    <script src="script.js"></script>
+    
+</head>
+<body class="antialiased">
+
+    <!-- ===== HEADER / NAVEGACIÓN ===== -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold text-white">JHON CAJA</a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-gray-300 hover:text-white transition">Inicio</a>
+                <a href="#about" class="text-gray-300 hover:text-white transition">Sobre mí</a>
+                <a href="#services" class="text-gray-300 hover:text-white transition">Servicios</a>
+                <a href="#portfolio" class="text-gray-300 hover:text-white transition">Portafolio</a>
+                <a href="#contact" class="text-gray-300 hover:text-white transition">Contacto</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900">
+             <a href="#home" class="block py-2 px-4 text-sm hover:bg-gray-700">Inicio</a>
+             <a href="#about" class="block py-2 px-4 text-sm hover:bg-gray-700">Sobre mí</a>
+             <a href="#services" class="block py-2 px-4 text-sm hover:bg-gray-700">Servicios</a>
+             <a href="#portfolio" class="block py-2 px-4 text-sm hover:bg-gray-700">Portafolio</a>
+             <a href="#contact" class="block py-2 px-4 text-sm hover:bg-gray-700">Contacto</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== SECCIÓN INICIO (HERO) ===== -->
+        <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+            <!-- Contenedor del Slider -->
+            <div id="hero-slider" class="absolute top-0 left-0 w-full h-full">
+                <div class="slider-slide active" style="background-image: url('./imagenes/slider1.jfif');"></div>
+                <div class="slider-slide" style="background-image: url('./imagenes/slider2.webp');"></div>
+                <div class="slider-slide" style="background-image: url('./imagenes/slider3.jfif');"></div>
+            </div>
+            
+            <div class="absolute inset-0 bg-black opacity-60 z-10"></div>
+            
+            <div class="text-center z-20 p-4">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-4 reveal">Hola, soy Jhon Caja Vilca</h1>
+                <p class="text-xl md:text-2xl text-gray-200 mb-8 reveal" style="transition-delay: 200ms;">Diseñador y Desarrollador Web Creativo</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 reveal" style="transition-delay: 400ms;">
+                    <a href="#contact" class="btn-accent w-full sm:w-auto text-center font-bold py-3 px-8 rounded-full text-lg">Contrátame</a>
+                    <a href="./assets/cvJhonCaja.pdf" download="Jhon_Caja_CV.pdf" class="btn-secondary w-full sm:w-auto text-center font-bold py-3 px-8 rounded-full text-lg">Descargar CV</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN SOBRE MÍ ===== -->
+        
+    <section id="about" class="py-20 md:py-32">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                
+                <!-- Contenedor de la Imagen con Efecto 3D y Overlay -->
+                <div class="perspective-container flex justify-center items-center">
+                    <!-- Contenedor principal que ahora tiene los bordes redondeados y oculta el desbordamiento -->
+                    <div class="relative group w-4/5 md:w-full max-w-sm preserve-3d rounded-lg overflow-hidden">
+                        <!-- NOTA: Reemplaza 'src' con la URL de tu imagen PNG sin fondo -->
+                        <img 
+                            src="./imagenes/xd.jpg" 
+                            alt="Retrato de Juan Pérez" 
+                            class="
+                                w-full
+                                transition-transform 
+                                duration-500 
+                                ease-in-out
+                                group-hover:rotate-y-15 
+                                group-hover:-rotate-x-6
+                                group-hover:-translate-y-4
+                                group-hover:scale-105
+                                filter
+                                drop-shadow-2xl
+                            "
+                            onerror="this.onerror=null;this.src='https://placehold.co/400x400/1f2937/ffffff?text=Error+al+cargar';"
+                        >
+                        <!-- Overlay oscuro con texto que aparece al pasar el cursor -->
+                        <div class="
+                            absolute 
+                            inset-0 
+                            bg-black 
+                            bg-opacity-60 
+                            flex 
+                            items-center 
+                            justify-center 
+                            opacity-0 
+                            group-hover:opacity-100 
+                            transition-opacity 
+                            duration-500 
+                            ease-in-out
+                        ">
+                            <div class="text-center text-white p-4">
+                                <h3 class="font-bold text-xl mb-2">Diseño y Desarrollo</h3>
+                                <p class="text-sm">Creando experiencias digitales únicas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contenido de Texto con Estilo Moderno -->
+                <div class="bg-gray-800 bg-opacity-50 backdrop-blur-sm border border-gray-700 p-8 rounded-lg shadow-2xl">
+                    <h2 class="text-4xl font-bold mb-4 text-white">Sobre Mí</h2>
+                    <p class="text-gray-300 mb-6">
+                        Apasionado por la tecnología y el diseño, con más de 5 años de experiencia creando soluciones web intuitivas y atractivas. Mi objetivo es transformar ideas en realidades digitales que no solo se vean bien, sino que también ofrezcan una experiencia de usuario excepcional.
+                    </p>
+                    <ul class="text-gray-200 space-y-4 mb-8">
+                        <li class="flex items-center hover:text-blue-400 transition-colors duration-300 cursor-pointer"><i class="fas fa-map-marker-alt text-blue-400 mr-3 w-4 text-center"></i> Huancayo, Perú</li>
+                        <li class="flex items-center hover:text-blue-400 transition-colors duration-300 cursor-pointer"><i class="fas fa-envelope text-blue-400 mr-3 w-4 text-center"></i> cajajhon07@gmail.com</li>
+                        <li class="flex items-center hover:text-blue-400 transition-colors duration-300 cursor-pointer"><i class="fas fa-phone text-blue-400 mr-3 w-4 text-center"></i> +51 937 273 210</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- ===== SECCIÓN PORTAFOLIO ===== -->
+        <section id="portfolio" class="py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 reveal">
+                    <h2 class="text-4xl font-bold text-white">Mi Portafolio</h2>
+                    <p class="text-gray-400 mt-2">Una selección de mis trabajos recientes.</p>
+                </div>
+                <!-- Filtros -->
+                <div id="portfolio-filters" class="flex justify-center space-x-2 md:space-x-4 mb-12 reveal">
+                    <button class="filter-btn active py-2 px-4 rounded-lg transition" data-filter="all">Todos</button>
+                    <button class="filter-btn py-2 px-4 rounded-lg transition" data-filter="web">Web</button>
+                    <button class="filter-btn py-2 px-4 rounded-lg transition" data-filter="design">Diseño</button>
+                    <button class="filter-btn py-2 px-4 rounded-lg transition" data-filter="app">App</button>
+                </div>
+                <!-- Galería -->
+                <div id="portfolio-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Proyecto 1 -->
+                    <a href="https://colegiosagradoscorazones.com/" target="_blank" rel="noopener noreferrer">
+                        <div class="portfolio-item group relative overflow-hidden rounded-lg reveal" data-category="web">
+                            <img src="./imagenes/imagen1.jpg" alt="Proyecto Web 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition duration-500 flex items-center justify-center">
+                                <div class="text-center opacity-0 group-hover:opacity-100 transition duration-500">
+                                    <h4 class="text-xl font-bold text-white">Sitio Educativo</h4>
+                                    <p class="text-gray-300">Desarrollo Web</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Proyecto 2 -->
+                    <a href="https://abarrotes.vercel.app/" target="_blank" rel="noopener noreferrer">
+                        <div class="portfolio-item group relative overflow-hidden rounded-lg reveal" data-category="design">
+                            <img src="./imagenes/imagen3.jpeg" alt="Proyecto Diseño 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition duration-500 flex items-center justify-center">
+                                <div class="text-center opacity-0 group-hover:opacity-100 transition duration-500">
+                                    <h4 class="text-xl font-bold text-white">Diseño de pagina Abarrotes</h4>
+                                    <p class="text-gray-300">Diseño Gráfico</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Proyecto 3 -->
+                    <a href="https://estacionamiento-utp.vercel.app/" target="_blank" rel="noopener noreferrer">
+                        <div class="portfolio-item group relative overflow-hidden rounded-lg reveal" data-category="app">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1974&auto=format&fit=crop" alt="Proyecto App 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition duration-500 flex items-center justify-center">
+                                <div class="text-center opacity-0 group-hover:opacity-100 transition duration-500">
+                                    <h4 class="text-xl font-bold text-white">App de Estacionamiento</h4>
+                                    <p class="text-gray-300">Diseño de App</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                     <!-- Proyecto 4 -->
+                    <a href="https://fruta-tau.vercel.app/" target="_blank" rel="noopener noreferrer">
+                        <div class="portfolio-item group relative overflow-hidden rounded-lg reveal" data-category="web">
+                            <img src="./imagenes/imagen2.jpeg" alt="Proyecto Web 2" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition duration-500 flex items-center justify-center">
+                                <div class="text-center opacity-0 group-hover:opacity-100 transition duration-500">
+                                    <h4 class="text-xl font-bold text-white">E-commerce de Fruteria</h4>
+                                    <p class="text-gray-300">Desarrollo Web</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN SERVICIOS ===== -->
+        <section id="services" class="py-20 md:py-32 bg-black">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 reveal">
+                    <h2 class="text-4xl font-bold text-white">Mis Servicios</h2>
+                    <p class="text-gray-400 mt-2">Soluciones a la medida de tus necesidades.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Tarjeta de Servicio 1 -->
+                    <div class="card p-8 text-center reveal rounded-lg">
+                        <i class="fas fa-palette text-5xl text-blue-400 mb-6"></i>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Diseño UI/UX</h3>
+                        <p class="text-gray-400">Diseño interfaces atractivas y fáciles de usar, centradas en la experiencia del usuario.</p>
+                    </div>
+                    <!-- Tarjeta de Servicio 2 -->
+                    <div class="card p-8 text-center reveal rounded-lg" style="transition-delay: 200ms;">
+                        <i class="fas fa-code text-5xl text-blue-400 mb-6"></i>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Desarrollo Web</h3>
+                        <p class="text-gray-400">Convierto diseños en sitios web funcionales, rápidos y responsivos con las últimas tecnologías.</p>
+                    </div>
+                    <!-- Tarjeta de Servicio 3 -->
+                    <div class="card p-8 text-center reveal rounded-lg" style="transition-delay: 400ms;">
+                        <i class="fas fa-rocket text-5xl text-blue-400 mb-6"></i>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Optimización SEO</h3>
+                        <p class="text-gray-400">Mejoro la visibilidad de tu sitio web en motores de búsqueda para atraer más tráfico.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ===== SECCIÓN CONTACTO ===== -->
+        <section id="contact" class="py-20 md:py-32 bg-black">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 reveal">
+                    <h2 class="text-4xl font-bold text-white">Hablemos</h2>
+                    <p class="text-gray-400 mt-2">¿Tienes un proyecto en mente? Contáctame.</p>
+                </div>
+                <div class="max-w-4xl mx-auto">
+                    <form action="#" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
+                        <input type="text" placeholder="Tu Nombre" class="bg-gray-800 border border-gray-700 rounded-lg p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500 text-white">
+                        <input type="email" placeholder="Tu Email" class="bg-gray-800 border border-gray-700 rounded-lg p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500 text-white">
+                        <textarea placeholder="Tu Mensaje" rows="5" class="md:col-span-2 bg-gray-800 border border-gray-700 rounded-lg p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500 text-white"></textarea>
+                        <div class="md:col-span-2 text-center">
+                            <button type="submit" class="btn-accent font-bold py-3 px-12 rounded-lg">Enviar Mensaje</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-gray-900 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-400">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://www.facebook.com/jhon420cv" target="_blank" class="hover:text-white transition"><i class="fab fa-facebook-f text-xl"></i></a>
+                <a href="https://wa.me/51937273210" target="_blank" class="hover:text-white transition"><i class="fab fa-whatsapp text-xl"></i></a>
+                <a href="#" target="_blank" class="hover:text-white transition"><i class="fab fa-linkedin-in text-xl"></i></a>
+                <a href="#" target="_blank" class="hover:text-white transition"><i class="fab fa-github text-xl"></i></a>
+            </div>
+            <p>&copy; 2025 Jhon Caja . Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
