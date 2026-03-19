@@ -106,3 +106,27 @@ document.addEventListener('DOMContentLoaded', function() {
                 });
             }
         });
+
+function enviarWhatsApp(event) {
+    event.preventDefault(); // Evita que la página se recargue
+
+    // 1. Reemplaza con tu número (código de país + número sin espacios ni +)
+    const telefono = "51937273210"; 
+
+    // 2. Capturamos los datos de los inputs
+    const nombre = document.getElementById('nombre').value;
+    const email = document.getElementById('email').value;
+    const mensaje = document.getElementById('mensaje').value;
+
+    // 3. Creamos el mensaje estructurado
+    const texto = `*Nuevo mensaje para Desarrollo Web*%0A%0A` +
+                  `*Nombre:* ${nombre}%0A` +
+                  `*Email:* ${email}%0A` +
+                  `*Mensaje:* ${mensaje}`;
+
+    // 4. Construimos la URL de WhatsApp
+    const url = `https://wa.me/${telefono}?text=${texto}`;
+
+    // 5. Abrimos en una nueva pestaña
+    window.open(url, '_blank');
+}

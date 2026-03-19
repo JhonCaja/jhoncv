@@ -151,19 +151,33 @@
                 </div>
                 <!-- Galería -->
                 <div id="portfolio-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
                     <!-- Proyecto 1 -->
-                    <a href="https://colegiosagradoscorazones.com/" target="_blank" rel="noopener noreferrer">
+                    <a href="https://terraza-omega.vercel.app/" target="_blank" rel="noopener noreferrer">
                         <div class="portfolio-item group relative overflow-hidden rounded-lg reveal" data-category="web">
-                            <img src="./imagenes/imagen1.jpg" alt="Proyecto Web 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                            <img src="./imagenes/imagen5.jpeg" alt="Proyecto Web 2" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
                             <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition duration-500 flex items-center justify-center">
                                 <div class="text-center opacity-0 group-hover:opacity-100 transition duration-500">
-                                    <h4 class="text-xl font-bold text-white">Sitio Educativo</h4>
+                                    <h4 class="text-xl font-bold text-white">Sistema de Restaurante</h4>
                                     <p class="text-gray-300">Desarrollo Web</p>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <!-- Proyecto 2 -->
+                   
+                     <!-- Proyecto 2 -->
+                    <a href="https://odonto-sage.vercel.app/" target="_blank" rel="noopener noreferrer">
+                        <div class="portfolio-item group relative overflow-hidden rounded-lg reveal" data-category="web">
+                            <img src="./imagenes/imagen6.jpeg" alt="Proyecto Web 2" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition duration-500 flex items-center justify-center">
+                                <div class="text-center opacity-0 group-hover:opacity-100 transition duration-500">
+                                    <h4 class="text-xl font-bold text-white">Sitio Web Dental</h4>
+                                    <p class="text-gray-300">Desarrollo Web</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    <!-- Proyecto 3 -->
                     <a href="https://abarrotes.vercel.app/" target="_blank" rel="noopener noreferrer">
                         <div class="portfolio-item group relative overflow-hidden rounded-lg reveal" data-category="design">
                             <img src="./imagenes/imagen3.jpeg" alt="Proyecto Diseño 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
@@ -175,7 +189,7 @@
                             </div>
                         </div>
                     </a>
-                    <!-- Proyecto 3 -->
+                    <!-- Proyecto 4 -->
                     <a href="https://estacionamiento-utp.vercel.app/" target="_blank" rel="noopener noreferrer">
                         <div class="portfolio-item group relative overflow-hidden rounded-lg reveal" data-category="app">
                             <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1974&auto=format&fit=crop" alt="Proyecto App 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
@@ -187,13 +201,25 @@
                             </div>
                         </div>
                     </a>
-                     <!-- Proyecto 4 -->
+                     <!-- Proyecto 5 -->
                     <a href="https://fruta-tau.vercel.app/" target="_blank" rel="noopener noreferrer">
                         <div class="portfolio-item group relative overflow-hidden rounded-lg reveal" data-category="web">
                             <img src="./imagenes/imagen2.jpeg" alt="Proyecto Web 2" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
                             <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition duration-500 flex items-center justify-center">
                                 <div class="text-center opacity-0 group-hover:opacity-100 transition duration-500">
                                     <h4 class="text-xl font-bold text-white">E-commerce de Fruteria</h4>
+                                    <p class="text-gray-300">Desarrollo Web</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                     <!-- Proyecto 6 -->
+                    <a href="https://colegiosagradoscorazones.com/" target="_blank" rel="noopener noreferrer">
+                        <div class="portfolio-item group relative overflow-hidden rounded-lg reveal" data-category="web">
+                            <img src="./imagenes/imagen1.jpg" alt="Proyecto Web 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition duration-500 flex items-center justify-center">
+                                <div class="text-center opacity-0 group-hover:opacity-100 transition duration-500">
+                                    <h4 class="text-xl font-bold text-white">Sitio Educativo</h4>
                                     <p class="text-gray-300">Desarrollo Web</p>
                                 </div>
                             </div>
@@ -241,14 +267,17 @@
                     <p class="text-gray-400 mt-2">¿Tienes un proyecto en mente? Contáctame.</p>
                 </div>
                 <div class="max-w-4xl mx-auto">
-                    <form action="#" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
-                        <input type="text" placeholder="Tu Nombre" class="bg-gray-800 border border-gray-700 rounded-lg p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500 text-white">
-                        <input type="email" placeholder="Tu Email" class="bg-gray-800 border border-gray-700 rounded-lg p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500 text-white">
-                        <textarea placeholder="Tu Mensaje" rows="5" class="md:col-span-2 bg-gray-800 border border-gray-700 rounded-lg p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500 text-white"></textarea>
-                        <div class="md:col-span-2 text-center">
-                            <button type="submit" class="btn-accent font-bold py-3 px-12 rounded-lg">Enviar Mensaje</button>
-                        </div>
-                    </form>
+                    <form id="contactForm" class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal" onsubmit="enviarWhatsApp(event)">
+    <input type="text" id="nombre" placeholder="Tu Nombre" required class="bg-gray-800 border border-gray-700 rounded-lg p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500 text-white">
+    
+    <input type="email" id="email" placeholder="Tu Email" required class="bg-gray-800 border border-gray-700 rounded-lg p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500 text-white">
+    
+    <textarea id="mensaje" placeholder="Tu Mensaje" rows="5" required class="md:col-span-2 bg-gray-800 border border-gray-700 rounded-lg p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500 text-white"></textarea>
+    
+    <div class="md:col-span-2 text-center">
+        <button type="submit" class="btn-accent font-bold py-3 px-12 rounded-lg">Enviar Mensaje</button>
+    </div>
+</form>
                 </div>
             </div>
         </section>
